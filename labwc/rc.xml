@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+
+<!--
+  This is a very simple config file with many options missing. For a complete
+  set of options with comments, see docs/rc.xml.all
+-->
+
+<labwc_config>
+
+<!-- Core Window Manager Settings -->
+  <core>
+    <decoration>server</decoration>
+    <gap>5</gap>
+  </core>
+
+  <!--theme>
+    <name>OB-Everforest-Dark</name>
+    <cornerRadius>10</cornerRadius>
+    <font name="sans" size="10" />
+  </theme-->
+
+  <keyboard>
+    <default />
+
+    <!--
+      Remove a previously defined keybind
+      A shorter alternative is <keybind key="W-F4" />
+    -->
+    <!-- Launch XFCE Terminal (Super + Enter) -->
+    <keybind key="W-Return">
+        <action name="Execute" command="xfce4-terminal" />
+    </keybind>
+
+    <!-- Launch Firefox (Super + b) -->
+    <keybind key="W-b">
+        <action name="Execute" command="firefox" />
+    </keybind>
+
+    <!-- Exit/Logout Session (Super + Shift + e) -->
+    <keybind key="W-S-e">
+        <action name="Exit" />
+    </keybind>
+
+  <mouse>
+    <default />
+    <!-- Show a custom menu on desktop right click -->
+    <context name="Root">
+      <mousebind button="Right" action="Press">
+        <action name="ShowMenu" menu="some-custom-menu" />
+      </mousebind>
+    </context>
+  </mouse>
+
+</labwc_config>

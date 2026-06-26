@@ -1,0 +1,18 @@
+#!/bin/sh
+
+# 1. Wallpaper (e.g., swaybg or wpaperd)
+swaybg -i ~/Pictures/Wallpapers/Windows.jpg -m fill &
+
+# 2. Status Bar (e.g., waybar or yabar)
+waybar &
+
+# 3. Notification Daemon (e.g., mako or dunst)
+mako &
+
+# 4. Idle / Screen Lock management (e.g., swayidle)
+swayidle -w timeout 300 'swaylock -f' &
+
+# 5. Core background utilities (like a cliphist daemon or authentication agents)
+/usr/lib/policykit-1-gnome/polkit-gnome-authentication-agent-1 &
+# Polkit
+#/usr/bin/lxqt-policykit-agent >/dev/null 2>&1 &
